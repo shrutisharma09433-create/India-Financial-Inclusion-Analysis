@@ -1,0 +1,187 @@
+India Financial Inclusion & Digital Payment Behaviour Analysis
+
+Observations
+
+1. This data is about financial services in India.
+2. It contains information about people's bank accounts.
+3. It shows how people use UPI and other payment methods.
+4. It includes details about people's savings and loans.
+5. It contains information about age, income and education.
+6. It also tells us about people's knowledge of money.
+7. It helps us understand how people use digital payments.
+
+Questions ....?
+
+1. How many people have bank accounts?
+2. How many people use UPI?
+3. Which payment method is most popular?
+4. Do rural and urban people use UPI equally?
+5. How many people save money?
+6. How many people have emergency savings?
+
+Data info ---- Rows = 1200, Columns = 24
+
+DATA HAVE MISSING VALUES
+
+- Education_Level – 5 missing values
+- Employment_Status – 6 missing values
+- Monthly_Household_Income_Band – 3 missing values
+- Has_Internet_Access – 4 missing values
+- Uses_UPI – 4 missing values
+- UPI_Usage_Frequency – 5 missing values
+- Saved_Money_Last_12_Months – 5 missing values
+- Financial_Literacy_Level – 4 missing values
+- Trust_In_Digital_Payments_1_to_5 – 5 missing values
+
+DUPLICATE VALUE
+
+Data had 20 duplicate rows.
+
+
+DATA TYPE OF VALUES:
+
+Most columns have object data type.
+Two columns have float data type.
+One column has integer data type.
+
+Dataset Size After Removing Duplicates
+
+- The original dataset had 1200 rows and 24 columns.
+- I removed 20 duplicate rows.
+- Now the dataset has 1180 rows and 24 columns.
+
+Statistical Summary
+
+The describe() function is used to calculate the statistical summary of numerical columns.
+
+- Total records: 1180
+- Average household size: 4.67 persons
+- Average digital payment trust: 3.04 out of 5
+- Average money management confidence: 3.01 out of 5
+
+Gender Distribution
+
+- Male: 599
+- Female: 563
+- Other / Prefer not to say: 18
+
+The number of male respondents is slightly higher than the number of female respondents.
+
+Age group distribution
+
+Age_Group
+
+26-35    304
+36-45    281
+46-60    274
+18-25    207
+60+      114
+
+Education Level Analysis
+
+The dataset includes respondents from different educational backgrounds.
+
+- Secondary: 397
+- Higher Secondary: 299
+- Graduate: 193
+- Primary: 172
+- No Formal Schooling: 94
+- Postgraduate: 25
+
+Observation
+
+Most respondents have secondary-level education, while postgraduate respondents are the lowest in number.
+
+Employment Status Analysis
+
+The dataset includes respondents from different employment categories.
+
+- Self-employed: 251
+- Salaried: 242
+- Agriculture: 221
+- Homemaker: 168
+- Daily wage: 138
+- Student: 111
+- Not working / Retired: 49
+
+Observation
+
+Self-employed respondents are highest in number, while Not working / Retired respondents are lowest.
+
+Monthly Household Income Analysis
+
+The respondents belong to different monthly household income groups.
+
+- ₹10,000–₹25,000: 344
+- ₹25,001–₹50,000: 338
+- ₹50,001–₹1,00,000: 226
+- Below ₹10,000: 181
+- Above ₹1,00,000: 91
+
+Observation
+
+Most respondents belong to the ₹10,000–₹25,000 income group, while the above ₹1,00,000 income group has the lowest number.
+
+State wise observation:
+
+Tamil Nadu has the highest number of respondents (80), while Tripura has the lowest (15).
+
+Region wise:
+
+North region has the highest number of respondents (354), while the Northeast region has the lowest (96).
+
+Bank Account Analysis:
+
+Observation: Most respondents (960) have a bank account, while 220 respondents do not have one.
+
+Debit/ATM Card Analysis:
+
+Observation: 789 respondents have a debit/ATM card, while 391 respondents do not have one.
+
+Internet Access Analysis:
+
+Observation: 957 respondents have internet access, while 223 respondents do not.
+
+UPI Usage Analysis:
+
+Observation: 617 respondents use UPI, while 563 respondents do not use UPI.
+
+UPI Usage Frequency Analysis:
+
+Observation: Most respondents never use UPI (563), while 228 respondents use it daily.
+
+Primary Payment Method Analysis:
+
+Observation: Cash (479) is the most common payment method, closely followed by UPI (474).
+
+Saved Money Analysis:
+
+Observation: 672 respondents saved money in the last 12 months, while 508 did not.
+
+Borrowed Money Analysis:
+
+Observation: 967 respondents did not borrow money, while 213 respondents borrowed money in the last 12 months.
+
+Main Borrowing Source Analysis:
+
+Observation: Bank / NBFC is the most common borrowing source (102), followed by family and friends (44).
+
+Emergency Savings Coverage Analysis:
+
+Observation: Most respondents have emergency savings for less than one month (402), while only 53 respondents have savings for more than six months.
+
+Financial Literacy Analysis:
+
+Observation: Most respondents have intermediate financial literacy (515), while 329 respondents have basic financial literacy.
+
+Government Benefits Analysis:
+
+Observation: 720 respondents did not receive government benefits, while 460 respondents received them.
+
+Digital Payment Trust Analysis:
+
+Observation: Most respondents (526) have a neutral trust level of 3, while only 33 respondents gave the highest rating of 5.
+
+Money Management Confidence Analysis:
+
+Observation: Most respondents (486) have a confidence level of 3, while only 37 respondents gave the lowest rating of 1.
